@@ -1,61 +1,124 @@
-<h1 align="center">Anees Ahmed</h1>
+# Anees Ahmed
 
-<p align="center">
-  Software Engineering · AI &amp; Machine Learning · Full-Stack Development
-</p>
+**Software engineering student · Application development · AI & ML**
 
-<p align="center">
-  Sukkur IBA University &nbsp; / &nbsp; Pakistan
-</p>
+Sukkur IBA University, Pakistan
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/anees-ahmed-8214a5373/">LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="mailto:aneesahmed.se28@gmail.com">Email</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/yourboyanees01-cyber?tab=repositories">Repositories</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/anees-ahmed-8214a5373/) &nbsp; / &nbsp; [Email](mailto:aneesahmed.se28@gmail.com) &nbsp; / &nbsp; [Repositories](https://github.com/yourboyanees01-cyber?tab=repositories)
 
----
+<table>
+<tr>
+<td width="62%" valign="top">
 
 ### About
 
-I'm a software engineering student building practical applications with an interest in artificial intelligence, machine learning and software quality.
+I'm a software engineering student interested in designing practical, reliable software. My work combines application development, software quality and an ongoing exploration of artificial intelligence.
 
-Currently exploring full-stack development, data structures and algorithms, and system design.
+I enjoy building useful systems, learning through experimentation and improving how software is designed, tested and maintained.
+
+</td>
+<td width="38%" valign="top">
+
+### Current focus
+
+**Development**  
+Full-stack applications
+
+**Computer science**  
+Data structures & algorithms
+
+**Intelligence**  
+Machine learning fundamentals
+
+**Engineering**  
+Software design & quality
+
+</td>
+</tr>
+</table>
+
+### Contribution activity
+
+<a href="https://github.com/yourboyanees01-cyber#contributions">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yourboyanees01-cyber&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yourboyanees01-cyber&amp;theme=github">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yourboyanees01-cyber&amp;theme=github_dark" width="100%" alt="GitHub contribution history">
+</picture>
+</a>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yourboyanees01-cyber&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yourboyanees01-cyber&amp;theme=github">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yourboyanees01-cyber&amp;theme=github_dark" width="49%" alt="GitHub statistics">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yourboyanees01-cyber&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yourboyanees01-cyber&amp;theme=github">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yourboyanees01-cyber&amp;theme=github_dark" width="49%" alt="Languages by repository">
+</picture>
+</p>
 
 ### Selected work
 
-**[ProjectBuddy](https://github.com/yourboyanees01-cyber/ProjectBuddy)**
+<table>
+<tr>
+<td width="100%" valign="top">
 
-A collaborative desktop application for university students to discover project teams, manage join requests and track membership.
+**[ProjectBuddy](https://github.com/yourboyanees01-cyber/ProjectBuddy)** &nbsp; `Desktop application`
 
-`Java 21` `Swing` `SQLite` `Maven` `JUnit 5`
+A collaborative platform for university students to discover course project teams, request membership and manage team participation.
 
-[Source code](https://github.com/yourboyanees01-cyber/ProjectBuddy) · [Quality documentation](https://github.com/yourboyanees01-cyber/ProjectBuddy/tree/master/docs)
+Java 21 · Swing · SQLite · Maven · JUnit 5
 
-### Toolkit
+[Source code](https://github.com/yourboyanees01-cyber/ProjectBuddy) &nbsp; / &nbsp; [Engineering documentation](https://github.com/yourboyanees01-cyber/ProjectBuddy/tree/master/docs)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,py,cpp,js,html,css,git,github,mysql,sqlite,firebase,maven,vscode,figma&perline=14&theme=dark" width="100%" alt="Java, Python, C++, JavaScript, HTML, CSS, Git, GitHub, MySQL, SQLite, Firebase, Maven, VS Code and Figma"/>
-</p>
+</td>
+</tr>
+</table>
 
-**Data & ML:** NumPy · Pandas · scikit-learn · Matplotlib  
-**Engineering:** JUnit · JaCoCo · GitHub Actions · Jira  
-**Design & deployment:** Figma · Vercel
+[Explore all repositories →](https://github.com/yourboyanees01-cyber?tab=repositories)
 
-### Activity
+### Technical skills
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yourboyanees01-cyber&theme=transparent" width="100%" alt="GitHub contribution history"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yourboyanees01-cyber&theme=transparent" width="49%" alt="GitHub statistics"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yourboyanees01-cyber&theme=transparent" width="49%" alt="Languages by repository"/>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <a href="https://github.com/yourboyanees01-cyber#contributions">View contribution activity</a>
-</p>
+**Languages & web**
 
----
+Java · Python · C++  
+JavaScript · HTML · CSS
 
-<p align="center"><sub>Learn by building. Improve by iterating.</sub></p>
+</td>
+<td width="50%" valign="top">
+
+**Data & machine learning**
+
+NumPy · Pandas  
+scikit-learn · Matplotlib
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Databases & platforms**
+
+SQLite · MySQL · Firebase  
+Vercel
+
+</td>
+<td valign="top">
+
+**Engineering & design**
+
+Git · GitHub · Maven · JUnit  
+JaCoCo · GitHub Actions · Figma · Jira
+
+</td>
+</tr>
+</table>
+
+<sub>Interested in thoughtful design, dependable software and continuous learning.</sub>
