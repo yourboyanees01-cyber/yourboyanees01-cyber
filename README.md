@@ -1,27 +1,92 @@
-# 💫 About Me:
-# Hi there 👋 I'm Anees(neez)<br>🎓 Software Engineering Student @ Sukkur IBA University<br>🤖 Exploring Artificial Intelligence & Machine Learning<br>📚 Currently learning Data Structures & Algorithms<br>🎯 Aspiring AI/ML Engineer<br>💻 Languages: C++ | Java | Python | JavaScript | HTML | CSS<br>📦 Libraries & Tools: NumPy | Pandas | Scikit-Learn | Matplotlib<br>🛠️ Dev Tools: VS Code | Antigravity AI | Git & GitHub<br>🧱 Learning by building, growing by shipping<br>🤝 Let's connect and build something cool together<br>📫 Reach me at: aneesahmed.se28@gmail.com
+<div align="center">
 
+# Anees Ahmed
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/anees-ahmed-8214a5373 ) 
+**Software Engineering Student · Aspiring AI/ML Engineer · Software Developer**
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=yourboyanees01-cyber&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=yourboyanees01-cyber&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=yourboyanees01-cyber&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Sukkur IBA University · Pakistan
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=yourboyanees01-cyber&theme=shadow_green&no-frame=false&no-bg=false&margin-w=4)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anees-ahmed-8214a5373/)
+[![Email](https://img.shields.io/badge/Email-6D28D9?style=flat-square&logo=gmail&logoColor=white)](mailto:aneesahmed.se28@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-6D28D9?style=flat-square&logo=github&logoColor=white)](https://github.com/yourboyanees01-cyber)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=yourboyanees01-cyber&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=yourboyanees01-cyber&icon=4&color=4)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About me
+
+I'm a software engineering student at Sukkur IBA University, interested in building practical applications and exploring artificial intelligence and machine learning. I enjoy turning ideas into working software while improving my understanding of algorithms, system design and software quality.
+
+- **Current focus:** Data structures and algorithms, full-stack development, and AI/ML fundamentals.
+- **Engineering interests:** Application development, database design, software testing and collaborative development.
+- **Approach:** Learn by building, test what matters, and improve with every iteration.
+
+## Technical toolkit
+
+**Languages & web**
+
+![Python](https://img.shields.io/badge/Python-6D28D9?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-6D28D9?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-6D28D9?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-6D28D9?style=flat-square&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-6D28D9?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-6D28D9?style=flat-square&logo=css&logoColor=white)
+
+**AI & data — learning**
+
+![NumPy](https://img.shields.io/badge/NumPy-6D28D9?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-6D28D9?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-6D28D9?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-6D28D9?style=flat-square)
+
+**Databases & development**
+
+![SQLite](https://img.shields.io/badge/SQLite-6D28D9?style=flat-square&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-6D28D9?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-6D28D9?style=flat-square&logo=firebase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-6D28D9?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-6D28D9?style=flat-square&logo=github&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-6D28D9?style=flat-square&logo=apachemaven&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit%205-6D28D9?style=flat-square&logo=junit5&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-6D28D9?style=flat-square&logo=githubactions&logoColor=white)
+
+**Design & tools**
+
+![Figma](https://img.shields.io/badge/Figma-6D28D9?style=flat-square&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-6D28D9?style=flat-square)
+![Jira](https://img.shields.io/badge/Jira-6D28D9?style=flat-square&logo=jira&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-6D28D9?style=flat-square&logo=vercel&logoColor=white)
+
+## Featured project
+
+### [ProjectBuddy](https://github.com/yourboyanees01-cyber/ProjectBuddy)
+
+A collaborative university software quality engineering project that helps students discover course project teams, manage join requests and track team membership.
+
+**Stack:** Java 21 · Swing · SQLite · Maven · JUnit 5 · JaCoCo
+
+- Role-based functionality for students, team creators and administrators.
+- Automated verification, requirements traceability and documented testing evidence.
+- Continuous integration using GitHub Actions.
+
+[Explore the repository](https://github.com/yourboyanees01-cyber/ProjectBuddy) · [Quality documentation](https://github.com/yourboyanees01-cyber/ProjectBuddy/tree/master/docs)
+
+## GitHub activity
+
+<div align="center">
+
+[![GitHub statistics](https://github-readme-stats.shion.dev/api?username=yourboyanees01-cyber&show_icons=true&theme=transparent&title_color=A78BFA&icon_color=A78BFA&hide_border=true)](https://github.com/yourboyanees01-cyber)
+[![Most used languages](https://github-readme-stats.shion.dev/api/top-langs/?username=yourboyanees01-cyber&layout=compact&theme=transparent&title_color=A78BFA&hide_border=true)](https://github.com/yourboyanees01-cyber?tab=repositories)
+
+[View repositories](https://github.com/yourboyanees01-cyber?tab=repositories) · [View contributions](https://github.com/yourboyanees01-cyber#contributions)
+
+</div>
+
+---
+
+<div align="center">
+
+**Learning by building. Growing through practice.**
+
+</div>
